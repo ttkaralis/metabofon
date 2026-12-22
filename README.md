@@ -59,7 +59,9 @@ Theodoros Karalis (1), Aurelien Tripp (1), Agustina Salis Torres (1), Manas Kohl
 (3) The Department of Bioengineering, Translation and Innovation Hub, Imperial College, London UK 
 
 Cell Reports, Volume 46, Issue 1118517, January 26, 2027
+
 https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01596-2
+
 DOI: 10.1016/j.celrep.2026.118517 
 
 
